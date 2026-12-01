@@ -22,7 +22,8 @@
       "url": "https://www.bandshed.net/sounds/AVLDrumkits_SF2/Blonde_Bop_LV2.sf2",
       "format": "sf2",
       "install": "file",
-      "size": 31399792
+      "size": 31399792,
+      "sha256": "7fdb2ab1810604127f06e27f45669e0ed4ffd8d997f1929c0cad5b96a940b979"
     }
   ]
 }

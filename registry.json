@@ -25,7 +25,8 @@
           "url": "https://www.bandshed.net/sounds/AVLDrumkits_SF2/Black_Pearl_4_LV2.sf2",
           "format": "sf2",
           "install": "file",
-          "size": 19448258
+          "size": 19448258,
+          "sha256": "e0542ec19f2816ef4e0d00aeb087e7aa311e888d6f4805f971688bb267c6d405"
         }
       ]
     },
@@ -53,7 +54,8 @@
           "url": "https://www.bandshed.net/sounds/AVLDrumkits_SF2/Blonde_Bop_LV2.sf2",
           "format": "sf2",
           "install": "file",
-          "size": 31399792
+          "size": 31399792,
+          "sha256": "7fdb2ab1810604127f06e27f45669e0ed4ffd8d997f1929c0cad5b96a940b979"
         }
       ]
     },
@@ -81,7 +83,8 @@
           "url": "https://www.bandshed.net/sounds/AVLDrumkits_SF2/Red_Zeppelin_4_LV2.sf2",
           "format": "sf2",
           "install": "file",
-          "size": 26470546
+          "size": 26470546,
+          "sha256": "289fc3e30a4859eb74ae14eb08ddef453e8bf8eab3e501772dcf96fd8328a71a"
         }
       ]
     },
@@ -110,7 +113,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 6976695
+          "size": 6976695,
+          "sha256": "4e5891ca63dbafdcf18aaa08fa953250dfbaeddf04b0c1bfc0a7b1456586dc42"
         }
       ]
     },
@@ -229,7 +233,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 6037780
+          "size": 6037780,
+          "sha256": "9b41fa8418f6f1a14924381bc6ccbddbb665bbec2b5f46d4ab549e8d88a2e178"
         }
       ]
     },
@@ -290,7 +295,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 63256498
+          "size": 63256498,
+          "sha256": "dcdadeab31c7aff67ace2556ede4021897743b7ae88c187f2d12988483403295"
         }
       ]
     },
@@ -320,7 +326,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 332579821
+          "size": 332579821,
+          "sha256": "4f0859f02c3c001059b73c98f9300bbf34c6490e6b235d60c8356291a38313d0"
         }
       ]
     },
@@ -350,7 +357,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 127358936
+          "size": 127358936,
+          "sha256": "0ed99135d955940c1200e09ca9e36e261dfebbe8767ae58da6f298fe29fdd146"
         }
       ]
     },
@@ -379,7 +387,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 5232868
+          "size": 5232868,
+          "sha256": "d2090931a0339ba6b60c6713bc6d701393d3a420c20e56ad69a8d50de645135d"
         }
       ]
     },
@@ -408,7 +417,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 2613000
+          "size": 2613000,
+          "sha256": "f5b5cfe04435a9e9037d1f97d515dc596535acf26637db9579d724cd757f179e"
         }
       ]
     },
@@ -469,7 +479,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 86444136
+          "size": 86444136,
+          "sha256": "de9cb6cb158803c7ba41c0bf8d1da16ef03ec9bccbf205d2ccc0ec4bc9a10655"
         }
       ]
     },
@@ -499,7 +510,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 13727542
+          "size": 13727542,
+          "sha256": "543774e268e00eaf13968c53d9a42eada7f13564e559d51534ed552507c971ad"
         }
       ]
     },
@@ -529,7 +541,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 4815653
+          "size": 4815653,
+          "sha256": "2bec869d1b0e44a171ecd2016b4999b935f618eca5b5f74344e072e49f80a4e4"
         }
       ]
     },
@@ -558,7 +571,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 237775919
+          "size": 237775919,
+          "sha256": "c2f5c777851e3ad86cba119bf91aa6b915022512e81c37ea010ee6a3f8b5415d"
         }
       ]
     },
@@ -587,7 +601,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 15610628
+          "size": 15610628,
+          "sha256": "a342ade875b88885d6da7d1b60e79a4385abc9357b7469b205272e734571140e"
         }
       ]
     },
@@ -678,7 +693,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 11474857
+          "size": 11474857,
+          "sha256": "72dfe7c1e95898a74bcfb18c58ae4aae6e275454f3f677b163ede8255cac4bfe"
         }
       ]
     },
@@ -707,7 +723,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 9214536
+          "size": 9214536,
+          "sha256": "e904474b1eb44088e3f508b65b9c387baa72cb58f7734f1495eab4c348cc89ce"
         }
       ]
     },
@@ -797,7 +814,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 2047154
+          "size": 2047154,
+          "sha256": "5af4595187632a98e802893de32456beb6f0f865c20258c3ec35ff890b7f995e"
         }
       ]
     },
@@ -826,7 +844,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 54877940
+          "size": 54877940,
+          "sha256": "aef4c9e0a96f9a899a7838f65ff07565f6af247bbb4ff31e24dba3331a671a96"
         }
       ]
     },
@@ -895,7 +914,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 274424736
+          "size": 274424736,
+          "sha256": "0e481d40ac7114d6aef5bdcf7d0246829b8f8873de02049896cd120d8490bcae"
         }
       ]
     },
@@ -924,7 +944,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 7792228
+          "size": 7792228,
+          "sha256": "016c4b1c3053cdf1067dbe4a0c3a4a8ceb1ae5de31433edde27785f35c3387f4"
         }
       ]
     },
@@ -953,7 +974,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 3183518
+          "size": 3183518,
+          "sha256": "1d48403208a38555503bbd9f65d09815ee4edb10ba01e9a345935ae44c38179c"
         }
       ]
     },
@@ -983,7 +1005,8 @@
           "url": "https://github.com/Mindwerks/opl3-soundfont/releases/download/1.0/OPL-3_FM_128M.sf2",
           "format": "sf2",
           "install": "file",
-          "size": 135020964
+          "size": 135020964,
+          "sha256": "39bff96eee3dcfbce9665e3968701b894ca2136c7d0bd580281b2bbf59e80392"
         }
       ]
     },
@@ -1012,7 +1035,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 12348808
+          "size": 12348808,
+          "sha256": "42c4e000444c0cef2264392e8ef00818784a1ec2fb49936c394bebbe4720062c"
         }
       ]
     },
@@ -1041,7 +1065,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 2345077
+          "size": 2345077,
+          "sha256": "e6bff767c352cd27de2de8cfff326d0849a76bb38d876075eecd5ffd2dc5afd0"
         }
       ]
     },
@@ -1160,7 +1185,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 310397984
+          "size": 310397984,
+          "sha256": "15edb061d7ba60d58332f72dba8f8ce40988048cc703f935e6320f37d650e213"
         }
       ]
     },
@@ -1281,7 +1307,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.xz",
-          "size": 2749164
+          "size": 2749164,
+          "sha256": "4efc464d2c7ade96287fce5c2447ff6b7627d88bb080a8a732f729c79cff643b"
         }
       ]
     },
@@ -1310,7 +1337,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 7588540
+          "size": 7588540,
+          "sha256": "2a2eb595b47e780fc633391f756e972e87512d61adcb9564c3c27b9ffca3fb63"
         }
       ]
     },
@@ -1339,7 +1367,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 6446819
+          "size": 6446819,
+          "sha256": "a1556a8a431c64d2d9309d6e60d815f33e905a364e60da1c8cd9e273212f2711"
         }
       ]
     },
@@ -1368,7 +1397,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 3382236
+          "size": 3382236,
+          "sha256": "e8cf609b349a86d1002f47512c5e1a69fa44c2c8694b2d439b97617450340c1c"
         }
       ]
     },
@@ -1398,7 +1428,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 1766956
+          "size": 1766956,
+          "sha256": "3b31b23cdefc5a72615251053c2fc618a0e2cb41d470308a97c697b120b59a9b"
         }
       ]
     },
@@ -1427,7 +1458,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 5493409
+          "size": 5493409,
+          "sha256": "ce2876f93f7c3aded4a163dfa787cb708025023f80aeb01d178799a09f750e8e"
         }
       ]
     },
@@ -1457,7 +1489,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 3563685
+          "size": 3563685,
+          "sha256": "d094cd3067efd057fdbba0cc9ca831496fa9331580544ae943cb1dca9da476b1"
         }
       ]
     },
@@ -1486,7 +1519,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 4571849
+          "size": 4571849,
+          "sha256": "98bae7a0043801b1ae43a5f26d35fa425e0cb7cd1581b9b7e69c39302a2501a0"
         }
       ]
     },
@@ -1515,7 +1549,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 12102701
+          "size": 12102701,
+          "sha256": "15cae1eae1f4d2abc438dd552df4846f5dd978b85ef2c14f962465e55e5ea0ac"
         }
       ]
     },
@@ -1544,7 +1579,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 19534910
+          "size": 19534910,
+          "sha256": "01b0be2f96fa2acffe96a4af51a38e36834c7505835d31a04dc48129f366a1d0"
         }
       ]
     },
@@ -1573,7 +1609,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 7909567
+          "size": 7909567,
+          "sha256": "b2b7c66f8770e2b3db9d5115048a4a91747417332193fb57705e24c2afb5c3d9"
         }
       ]
     },
@@ -1602,7 +1639,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 9429325
+          "size": 9429325,
+          "sha256": "cce71a511f839c31675b7b606f62e7b7613ffc75a587898bd671f0ed1ab48974"
         }
       ]
     },
@@ -1632,7 +1670,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 22310184
+          "size": 22310184,
+          "sha256": "70a1db4b7bd33caf1f37187e29ff367d8c78d7043a6e36cf1b5e99f72412bb56"
         }
       ]
     },
@@ -1661,7 +1700,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 12594157
+          "size": 12594157,
+          "sha256": "4a6024721615d15bedff030a7e8259d380fdcef51f2a223961c69dfbbbdb39f1"
         }
       ]
     },
@@ -1690,7 +1730,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 22886392
+          "size": 22886392,
+          "sha256": "bc4a7508f8e4e6cd463250fb58bf1a362a0e7e57eaddd042b246d6a79fce8fe1"
         }
       ]
     },
@@ -1719,7 +1760,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 18137576
+          "size": 18137576,
+          "sha256": "3465a2ba04eb8f1af9904dc2355079aeb93fef515deafb81970851b37fefbd9d"
         }
       ]
     },
@@ -1748,7 +1790,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 4411732
+          "size": 4411732,
+          "sha256": "1fed457941efbd6e1deca6937d1859db7920946709732265426785e9e11bcf55"
         }
       ]
     },
@@ -1777,7 +1820,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 7804213
+          "size": 7804213,
+          "sha256": "177bc949c6bddda59091594d06495b2ac0615d233a50d0af449a0d8893caa72d"
         }
       ]
     },
@@ -1867,7 +1911,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.gz",
-          "size": 5560953
+          "size": 5560953,
+          "sha256": "af8f3a00e416dfb262bcaa904a1c84df04a51b72bbc1313aed012bc754bdf99b"
         }
       ]
     },
@@ -1896,7 +1941,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 4723477
+          "size": 4723477,
+          "sha256": "6a8dff96d9ad109c7ba6155b11f2c2dcc635850cdd43fc1db460f80c45a8e066"
         }
       ]
     },
@@ -1925,7 +1971,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 4492697
+          "size": 4492697,
+          "sha256": "2ebd88d83f67a7a0174b61ca09f28d10355e49c2214b1c769b3cf11e84815c90"
         }
       ]
     },
@@ -1954,7 +2001,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 1522308
+          "size": 1522308,
+          "sha256": "38eeee4b5a040c9c172a68dad2e37a657d8ae2d878f6a1f19ee2ab5f6dbd8461"
         }
       ]
     },
@@ -2013,7 +2061,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "7z",
-          "size": 5100075
+          "size": 5100075,
+          "sha256": "5d72c35572259804091657e094fb094c4ee45ffd4bc37f1708878ef6cfeeb129"
         }
       ]
     },
@@ -2072,7 +2121,8 @@
           "format": "sf2",
           "install": "archive",
           "archive": "tar.bz2",
-          "size": 36737684
+          "size": 36737684,
+          "sha256": "d243dc3e182a60df2a16e92828c1821cf3eb5748b45e2e2bdcfa9cf7af056026"
         }
       ]
     }

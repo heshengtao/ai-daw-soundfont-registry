@@ -22,7 +22,8 @@
       "url": "https://www.bandshed.net/sounds/AVLDrumkits_SF2/Red_Zeppelin_4_LV2.sf2",
       "format": "sf2",
       "install": "file",
-      "size": 26470546
+      "size": 26470546,
+      "sha256": "289fc3e30a4859eb74ae14eb08ddef453e8bf8eab3e501772dcf96fd8328a71a"
     }
   ]
 }

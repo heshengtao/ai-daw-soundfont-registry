@@ -24,7 +24,8 @@
       "url": "https://github.com/Mindwerks/opl3-soundfont/releases/download/1.0/OPL-3_FM_128M.sf2",
       "format": "sf2",
       "install": "file",
-      "size": 135020964
+      "size": 135020964,
+      "sha256": "39bff96eee3dcfbce9665e3968701b894ca2136c7d0bd580281b2bbf59e80392"
     }
   ]
 }

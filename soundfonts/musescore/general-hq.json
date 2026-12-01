@@ -24,7 +24,8 @@
       "format": "sf2",
       "install": "archive",
       "archive": "tar.xz",
-      "size": 274424736
+      "size": 274424736,
+      "sha256": "0e481d40ac7114d6aef5bdcf7d0246829b8f8873de02049896cd120d8490bcae"
     }
   ]
 }

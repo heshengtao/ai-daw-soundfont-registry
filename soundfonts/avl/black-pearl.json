@@ -22,7 +22,8 @@
       "url": "https://www.bandshed.net/sounds/AVLDrumkits_SF2/Black_Pearl_4_LV2.sf2",
       "format": "sf2",
       "install": "file",
-      "size": 19448258
+      "size": 19448258,
+      "sha256": "e0542ec19f2816ef4e0d00aeb087e7aa311e888d6f4805f971688bb267c6d405"
     }
   ]
 }

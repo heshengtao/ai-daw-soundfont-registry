@@ -23,7 +23,8 @@
       "format": "sf2",
       "install": "archive",
       "archive": "7z",
-      "size": 5493409
+      "size": 5493409,
+      "sha256": "ce2876f93f7c3aded4a163dfa787cb708025023f80aeb01d178799a09f750e8e"
     }
   ]
 }
